@@ -7,6 +7,18 @@
     {
       "source": "/pdv",
       "destination": "/index.html"
+    },
+    {
+      "source": "/balcao",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/delivery",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/pedidos",
+      "destination": "/index.html"
     }
   ]
 }
