@@ -1,6 +1,14 @@
 {
   "rewrites": [
     {
+      "source": "/inicio",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dashboard",
+      "destination": "/index.html"
+    },
+    {
       "source": "/financeiro",
       "destination": "/index.html"
     },
