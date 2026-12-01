@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/financeiro",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/pdv",
+      "destination": "/index.html"
+    }
+  ]
+}
