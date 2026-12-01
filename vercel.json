@@ -19,6 +19,14 @@
     {
       "source": "/pedidos",
       "destination": "/index.html"
+    },
+    {
+      "source": "/catalogo",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/mapa",
+      "destination": "/index.html"
     }
   ]
 }
